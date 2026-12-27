@@ -540,11 +540,11 @@ const isDirect =
 if (isDirect) {
   const db = getDb();
   const app = createApp(db);
-  app.listen(CONFIG.port, () => {
+  app.listen(CONFIG.port, '0.0.0.0', () => {
     const provider = getActiveLLMProvider();
-    console.log(`Twiggy Genie server running at http://localhost:${CONFIG.port}`);
-    console.log(`  MCP endpoint:  http://localhost:${CONFIG.port}/mcp (Streamable HTTP, Bearer auth)`);
-    console.log(`  Eval token:    POST http://localhost:${CONFIG.port}/api/eval/token`);
+    console.log(`Twiggy Genie server running at http://0.0.0.0:${CONFIG.port}`);
+    console.log(`  MCP endpoint:  /mcp (Streamable HTTP, Bearer auth)`);
+    console.log(`  Eval token:    POST /api/eval/token`);
     console.log(`  LLM engine:    ${provider.kind} (${provider.model})`);
   });
 }
