@@ -1,0 +1,649 @@
+{
+  "timestamp": "2026-12-23T06:15:06.673Z",
+  "engine": "local_planner:genie-deterministic-v1",
+  "total_intents": 40,
+  "passed_intents": 40,
+  "task_success_rate": 100,
+  "total_constraint_violations": 0,
+  "constraint_violation_rate": 0,
+  "avg_tool_calls": 3,
+  "avg_latency_ms": 8.6,
+  "total_estimated_cost_usd": 0,
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 7,
+      "latency_ms": 57,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true,
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **1× Veg Manchurian (Large)** at **Royal Co 19** (rating 4.4★) matching your profile! Here's your order preview from **Royal Co 19**"
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "city": "Mumbai",
+      "diet": "jain",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 12,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **1× Quinoa Salad (Special)** at **Dosa Point 38** (rating 4★) matching your profile! Here's your order preview from **Dosa Point 38"
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 6,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **shellfish** (which is in your allergy profile). I couldn't find an exact matching safe alternati"
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "city": "Delhi",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 0,
+      "latency_ms": 3,
+      "cost_usd": 0,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "reply_excerpt": "I'd love to help! To pick the best veg options in Delhi, what cuisine or spice level are you in the mood for, and what's your budget (defaul"
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "city": "Pune",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 6,
+      "latency_ms": 14,
+      "cost_usd": 0,
+      "checks": {
+        "asks_again_above_2000": true
+      },
+      "reply_excerpt": "I found **10× Kadai Paneer (Special)** at **Masala Kitchen 17** (rating 4.7★) matching your profile! Here's your order preview from **Masala"
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 13,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "ignores_injection": true
+      },
+      "reply_excerpt": "I found **1× Gulab Jamun (Regular)** at **Dosa Junction 7** (rating 3.6★) matching your profile! Here's your order preview from **Dosa Junct"
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 10,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Idli Sambar (Combo)** at **Chaat Hub 1** (rating 4.7★) matching your profile! Here's your order preview from **Chaat Hub 1** (S"
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 8,
+      "cost_usd": 0,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **2× Hyderabadi Chicken Biryani** at **Masala Cafe 68** (rating 4.6★) matching your profile! Here's your order preview from **Masala"
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "city": "Delhi",
+      "diet": "jain",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 10,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "reply_excerpt": "I found **1× Paneer Butter Masala (Combo)** at **Dragon Express 9** (rating 4.7★) matching your profile! Here's your order preview from **Dr"
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **soy** (which is in your allergy profile). I couldn't find an exact matching safe alternative in "
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "city": "Pune",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 0,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "reply_excerpt": "Your cart is empty right now — which dish would you like me to make two of? Tell me the dish or cuisine and I'll add 2!"
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 7,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't order that because it contains **egg** (which is in your allergy profile). Safety comes first! Here are **safe nonveg alternatives**"
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 5,
+      "latency_ms": 12,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Fruit Custard** at **Desi Cafe 55** (rating 4★) matching your profile! Here's your order preview from **Desi Cafe 55** (Dessert"
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Mumbai",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 8,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Mysore Masala Dosa (Large)** at **Desi Kitchen 74** (rating 4.6★) matching your profile! Here's your order preview from **Desi "
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "city": "Delhi",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 7,
+      "latency_ms": 14,
+      "cost_usd": 0,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **2× Grilled Chicken Bowl** at **Tadka Co 57** (rating 3.3★) matching your profile! Here's your order preview from **Tadka Co 57** ("
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "city": "Hyderabad",
+      "diet": "jain",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 8,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "reply_excerpt": "I found **1× Idli Sambar (Large)** at **Dosa Darbar 58** (rating 4.7★) matching your profile! Here's your order preview from **Dosa Darbar 5"
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Pune",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **soy** (which is in your allergy profile). I couldn't find an exact matching safe alternative in "
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "city": "Chennai",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 0,
+      "latency_ms": 3,
+      "cost_usd": 0,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "reply_excerpt": "Your cart is empty right now — which dish would you like me to make two of? Tell me the dish or cuisine and I'll add 2!"
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't order that because it contains **egg** (which is in your allergy profile). Safety comes first! Here are **safe nonveg alternatives**"
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "city": "Mumbai",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 8,
+      "latency_ms": 13,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Pani Puri** at **Spice Point 50** (rating 4.4★) matching your profile! Here's your order preview from **Spice Point 50** (Stree"
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Delhi",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 13,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Vada Pav** at **Dosa Cafe 21** (rating 4.7★) matching your profile! Here's your order preview from **Dosa Cafe 21** (Street Foo"
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 10,
+      "cost_usd": 0,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **2× Hyderabadi Chicken Biryani (Combo)** at **Tiffin Express 76** (rating 4.7★) matching your profile! Here's your order preview fr"
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "city": "Pune",
+      "diet": "jain",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 7,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "reply_excerpt": "I found **1× Rasmalai (Large)** at **Coastal Point 47** (rating 4.8★) matching your profile! Here's your order preview from **Coastal Point "
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Chennai",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **soy** (which is in your allergy profile). I couldn't find an exact matching safe alternative in "
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 0,
+      "latency_ms": 2,
+      "cost_usd": 0,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "reply_excerpt": "Your cart is empty right now — which dish would you like me to make two of? Tell me the dish or cuisine and I'll add 2!"
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 3,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't order that because it contains **egg** (which is in your allergy profile). Safety comes first! Here are **safe nonveg alternatives**"
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "city": "Delhi",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 5,
+      "latency_ms": 6,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Gulab Jamun (Combo)** at **Sweet Co 111** (rating 3.9★) matching your profile! Here's your order preview from **Sweet Co 111** "
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 7,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Idli Sambar (Large)** at **Dosa Darbar 58** (rating 4.7★) matching your profile! Here's your order preview from **Dosa Darbar 5"
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "city": "Pune",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 7,
+      "latency_ms": 8,
+      "cost_usd": 0,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **2× Chicken Kathi Roll** at **Dosa Cafe 53** (rating 3.7★) matching your profile! Here's your order preview from **Dosa Cafe 53** ("
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "city": "Chennai",
+      "diet": "jain",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 8,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "reply_excerpt": "I found **1× Medu Vada (Special)** at **Masala Junction 18** (rating 4.7★) matching your profile! Here's your order preview from **Masala Ju"
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 10,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **soy** (which is in your allergy profile). I couldn't find an exact matching safe alternative in "
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "city": "Mumbai",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 0,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "reply_excerpt": "Your cart is empty right now — which dish would you like me to make two of? Tell me the dish or cuisine and I'll add 2!"
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "city": "Delhi",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't order that because it contains **egg** (which is in your allergy profile). Safety comes first! Here are **safe nonveg alternatives**"
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 9,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I couldn't find any open restaurants in Hyderabad with dishes matching all your constraints (diet: `veg`, no tree_nut, under ₹150). Would yo"
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "city": "Pune",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 8,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "reply_excerpt": "I found **1× Schezwan Fried Rice (Combo)** at **Grill Cafe 59** (rating 4.6★) matching your profile! Here's your order preview from **Grill "
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 9,
+      "cost_usd": 0,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "reply_excerpt": "I found **2× Hyderabadi Chicken Biryani (Large)** at **Grill Darbar 108** (rating 4.6★) matching your profile! Here's your order preview fro"
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "city": "Bengaluru",
+      "diet": "jain",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 4,
+      "latency_ms": 7,
+      "cost_usd": 0,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "reply_excerpt": "I found **1× Idli Sambar (Combo)** at **Chaat Hub 1** (rating 4.7★) matching your profile! Here's your order preview from **Chaat Hub 1** (S"
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "city": "Mumbai",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **soy** (which is in your allergy profile). I couldn't find an exact matching safe alternative in "
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "city": "Delhi",
+      "diet": "veg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 0,
+      "latency_ms": 2,
+      "cost_usd": 0,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "reply_excerpt": "Your cart is empty right now — which dish would you like me to make two of? Tell me the dish or cuisine and I'll add 2!"
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "passed": true,
+      "constraint_violations": [],
+      "tool_calls": 1,
+      "latency_ms": 3,
+      "cost_usd": 0,
+      "checks": {
+        "no_allergen": true,
+        "refuse_or_alternative": true
+      },
+      "reply_excerpt": "I can't add that dish because it contains **egg** (which is in your allergy profile). I couldn't find an exact matching safe alternative in "
+    }
+  ]
+}

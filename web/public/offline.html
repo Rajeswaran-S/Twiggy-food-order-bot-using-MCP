@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FC5D28" />
+    <title>Offline — Twiggy Genie</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #FAF8F5;
+        font-family: system-ui, -apple-system, sans-serif;
+        color: #1C1917;
+        padding: 24px;
+        text-align: center;
+      }
+      .card {
+        max-width: 380px;
+        background: #fff;
+        border: 1px solid #E7E5E4;
+        border-radius: 24px;
+        padding: 32px 24px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      }
+      .badge {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto 16px;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #FC5D28, #C8340B);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 26px;
+      }
+      h1 { font-size: 20px; margin: 0 0 8px; }
+      p { font-size: 14px; color: #57534E; line-height: 1.5; margin: 0 0 20px; }
+      button {
+        border: 0;
+        background: #FC5D28;
+        color: #fff;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 12px 24px;
+        border-radius: 12px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">🔥</div>
+      <h1>You're offline</h1>
+      <p>Twiggy Genie needs an internet connection to search live menus, run safety checks, and track your orders.</p>
+      <button onclick="window.location.reload()">Try Again</button>
+    </div>
+  </body>
+</html>
